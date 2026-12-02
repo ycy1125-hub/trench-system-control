@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Restore SPA path redirected by 404.html on GitHub Pages
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
+    <title>Trench System Control | OSHA-Compliant Aluminum Trench Boxes — Made in USA</title>
+    <meta
+      name="description"
+      content="American-made, P.E.-certified, ultra-lightweight aluminum trench boxes, Shorlock end panels, spreaders, custom steel/aluminum shoring fabrication & repair. Manufactured in Winder, Georgia, shipping nationwide."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Trench System Control | OSHA-Compliant Aluminum Trench Boxes" />
+    <meta
+      property="og:description"
+      content="Rapidly deployable, pickup-bed portable, P.E.-certified aluminum trench boxes manufactured in Winder, Georgia and shipped nationwide."
+    />
+    <meta property="og:image" content="/images/hero-trench-box.jpg" />
+    <meta name="theme-color" content="#121A45" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Trench System Control LLC",
+        "url": "https://www.trenchsystemcontrol.com",
+        "telephone": "+1-678-332-6381",
+        "email": "sales@shoringusa.com",
+        "description": "Southeastern US manufacturer of OSHA-compliant, P.E.-certified ultra-lightweight aluminum trench boxes, Shorlock end panels, spreaders, custom aluminum and steel shoring, and repair services.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "407 Cedar Creek Rd.",
+          "addressLocality": "Winder",
+          "addressRegion": "GA",
+          "postalCode": "30680",
+          "addressCountry": "US"
+        },
+        "openingHours": "Mo-Fr 09:00-17:00",
+        "areaServed": "US",
+        "sameAs": [
+          "https://www.instagram.com/trenchsystemcontrol/",
+          "https://www.facebook.com/profile.php?id=61571859027184",
+          "https://www.linkedin.com/company/trenchsystemcontrol"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-white text-[#121A45] antialiased selection:bg-[#DE781E] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

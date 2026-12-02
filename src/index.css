@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Oswald', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #0B112E;
+  --color-navy-900: #121A45;
+  --color-navy-800: #1A255C;
+  --color-cobalt-700: #1C3194;
+  --color-cobalt-600: #24379A;
+  --color-cobalt-500: #2C44B5;
+  --color-steel-500: #4B77A6;
+  --color-safety-500: #DE781E;
+  --color-safety-600: #C66613;
+  --color-safety-400: #F08B33;
+  --color-surface-100: #F3F5F8;
+  --color-surface-200: #E5E9F0;
+}
+
+@layer base {
+  html, body {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.clip-diagonal-left {
+  clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+@media (max-width: 1024px) {
+  .clip-diagonal-left {
+    clip-path: none;
+  }
+}
+
+.industrial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.studio-blue-surface {
+  background: radial-gradient(circle at 50% 45%, #2338A1 0%, #192D8E 100%);
+}
